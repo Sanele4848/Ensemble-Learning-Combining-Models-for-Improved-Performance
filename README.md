@@ -50,8 +50,9 @@ To run this script on your local machine, follow these steps.
 Clone the repository and install the required dependencies. It is recommended to use a virtual environment.
 
 ```bash
-# Clone the repository (if applicable)
-# git clone ...
+# Clone the repository
+git clone https://github.com/Sanele4848/Ensemble-Learning-Combining-Models-for-Improved-Performance.git
+cd Ensemble-Learning-Combining-Models-for-Improved-Performance
 # cd ...
 
 # Install dependencies
