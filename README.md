@@ -53,7 +53,6 @@ Clone the repository and install the required dependencies. It is recommended to
 # Clone the repository
 git clone https://github.com/Sanele4848/Ensemble-Learning-Combining-Models-for-Improved-Performance.git
 cd Ensemble-Learning-Combining-Models-for-Improved-Performance
-# cd ...
 
 # Install dependencies
 pip install numpy pandas scikit-learn matplotlib six
